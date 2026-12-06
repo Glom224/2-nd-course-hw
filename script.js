@@ -30,8 +30,6 @@ switch (monthNumber) {
   default: console.log('неверный номер месяца');
 }
 
-
-
 /*
 // Задание 1
 {
