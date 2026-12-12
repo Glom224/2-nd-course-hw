@@ -44,7 +44,7 @@ function cubeNumber() {
     if (isNaN(num)) {
         return 'Переданный параметр не является числом';
     }
-    return `\${num} в кубе равняется ${Math.pow(num, 3)}`;
+    return `${num} в кубе равняется ${Math.pow(num, 3)}`;
 }
 
 // Задание 7
