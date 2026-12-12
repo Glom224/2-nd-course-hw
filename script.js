@@ -1,5 +1,80 @@
 
 // Задание 1
+function minNumber(a, b) {
+    return a < b ? a : b;
+}
+
+// Задание 2
+function checkParity(n) {
+    return n % 2 === 0 ? 'Число четное' : 'Число нечетное';
+}
+
+// Задание 3
+function squareConsole(num) {
+    console.log(num * num);
+}
+
+function squareValue(num) {
+    return num * num;
+}
+
+// Задание 4
+function checkAge() {
+    let age = prompt('Сколько вам лет?');
+    if (age < 0) {
+        return 'Вы ввели неправильное значение';
+    } else if (age >= 13) {
+        return 'Добро пожаловать!';
+    } else {
+        return 'Привет, друг!';
+    }
+}
+
+// Задание 5
+function multiplyNumbers(a, b) {
+    if (isNaN(a) || isNaN(b)) {
+        return 'Одно или оба значения не являются числом';
+    }
+    return a * b;
+}
+
+// Задание 6
+function cubeNumber() {
+    let num = prompt('Введите число:');
+    if (isNaN(num)) {
+        return 'Переданный параметр не является числом';
+    }
+    return `\${num} в кубе равняется ${Math.pow(num, 3)}`;
+}
+
+// Задание 7
+function Circle(radius) {
+    this.radius = radius;
+    
+    this.getArea = function() {
+        return Math.PI * this.radius * this.radius;
+    }
+    
+    this.getPerimeter = function() {
+        return 2 * Math.PI * this.radius;
+    }
+}
+
+let circle1 = new Circle(5);
+let circle2 = new Circle(10);
+
+console.log(minNumber(8, 4), minNumber(6, 6));
+console.log(checkParity(4), checkParity(7)); 
+squareConsole(4); // 16
+console.log(squareValue(4)); 
+console.log(checkAge()); 
+console.log(multiplyNumbers(4, 5), multiplyNumbers('4', 5)); 
+console.log(cubeNumber());
+console.log(circle1.getArea(), circle2.getPerimeter());
+
+/*
+
+// Задание 1
 for (let i = 0; i < 2; i++) {
     console.log('Привет');
 }
@@ -43,9 +118,6 @@ const firstFriday = 5;
 for (let day = firstFriday; day <= 31; day += 7) {
     console.log(`Сегодня пятница, ${day}-е число. Необходимо подготовить отчет.`);
 }
-
-
-/*
 
 // Задание 1
 let password = 'пароль';
