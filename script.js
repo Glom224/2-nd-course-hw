@@ -1,5 +1,111 @@
 
 // Задание 1
+const number = [1, 5, 4, 10, 0, 3];
+for (let i = 0; i < number.length; i++) {
+    if (number[i] === 10) {
+        break;
+    }
+    console.log(number[i]);
+}
+
+// Задание 2
+const numbers = [1, 5, 4, 10, 0, 3];
+let index = -1;
+for (let i = 0; i < numbers.length; i++) {
+    if (numbers[i] === 4) {
+        index = i;
+        break;
+    }
+}
+console.log(index);
+
+// Задание 3
+const values = [1, 3, 5, 10, 20];
+console.log(values.join(' '));
+
+// Задание 4
+const grid = [[], [], []];
+for (let i = 0; i < 3; i++) {
+    for (let j = 0; j < 3; j++) {
+        grid[i].push(1);
+    }
+}
+console.log(grid);
+
+// Задание 5
+const initial = [1, 1, 1];
+initial.push(2, 2, 2);
+console.log(initial);
+
+// Задание 6
+const mixedArray = [9, 8, 7, 'a', 6, 5];
+mixedArray.sort();
+const numbersOnly = mixedArray.filter(item => typeof item === 'number');
+console.log(numbersOnly);
+
+// Задание 7
+const quizNumbers = [9, 8, 7, 6, 5];
+const userGuess = prompt('Введите число:');
+if (quizNumbers.includes(userGuess)) {
+    alert('Угадал!');
+} else {
+    alert('Не угадал!');
+}
+
+// Задание 8
+const text = 'abcdef';
+const reversedText = text.split('').reverse().join('');
+console.log(reversedText);
+
+// Задание 9
+const nestedArray = [[1, 2, 3], [4, 5, 6]];
+const flatArray = [...nestedArray.flat()];
+console.log(flatArray);
+
+// Задание 10
+const sequence = [5, 2, 8, 1, 9, 3];
+for (let i = 0; i < sequence.length - 1; i++) {
+    console.log(sequence[i] + sequence[i + 1]);
+}
+
+// Задание 11
+function squareArray(arr) {
+    return arr.map(num => num * num);
+}
+console.log(squareArray([1, 2, 3, 4]));
+
+// Задание 12
+function wordLength(arr) {
+    return arr.map(word => word.length);
+}
+console.log(wordLength(['hello', 'world']));
+
+// Задание 13
+function negativeArray(arr) {
+    return arr.filter(num => num < 0);
+}
+console.log(negativeArray([1, -2, 3, -4, 5]));
+
+// Задание 14
+const originalArray = [];
+for (let i = 0; i < 10; i++) {
+    originalArray.push(Math.floor(Math.random() * 11));
+}
+const evenNumbers = originalArray.filter(num => num % 2 === 0);
+console.log('Исходный массив:', originalArray);
+console.log('Массив четных чисел:', evenNumbers);
+
+// Задание 15
+const randomArray = [];
+for (let i = 0; i < 6; i++) {
+    randomArray.push(Math.floor(Math.random() * 10) + 1);
+}
+console.log('Массив:', randomArray);
+console.log('Среднее арифметическое:', randomArray.reduce((acc, curr) => acc + curr, 0) / randomArray.length);
+
+/*
+
+// Задание 1
 function minNumber(a, b) {
     return a < b ? a : b;
 }
@@ -44,7 +150,7 @@ function cubeNumber() {
     if (isNaN(num)) {
         return 'Переданный параметр не является числом';
     }
-    return `\${num} в кубе равняется ${Math.pow(num, 3)}`;
+    return `${num} в кубе равняется ${Math.pow(num, 3)}`;
 }
 
 // Задание 7
@@ -71,8 +177,6 @@ console.log(checkAge());
 console.log(multiplyNumbers(4, 5), multiplyNumbers('4', 5)); 
 console.log(cubeNumber());
 console.log(circle1.getArea(), circle2.getPerimeter());
-
-/*
 
 // Задание 1
 for (let i = 0; i < 2; i++) {
