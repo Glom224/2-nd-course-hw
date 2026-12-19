@@ -1,11 +1,14 @@
 
-// Задание 1
 const number = [1, 5, 4, 10, 0, 3];
-for (let i = 0; i < number.length; i++) {
-    if (number[i] === 10) {
-        break;
-    }
+let i = 0;
+
+while (i < number.length && number[i] !== 10) {
     console.log(number[i]);
+    i++;
+}
+
+if (i < number.length) {
+    console.log(10);
 }
 
 // Задание 2
