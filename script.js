@@ -1,4 +1,67 @@
 
+// Задание 1
+console.log('js'.toUpperCase());
+
+// Задание 2
+function filterByPrefix(arr, prefix) {
+  const p = prefix.toLowerCase();
+  return arr.filter(s => s.toLowerCase().startsWith(p));
+}
+console.log(filterByPrefix(['JS-разработчик', 'java-разработчик', 'python', 'JS-вёрстка'], 'js'));
+
+// Задание 3
+console.log(Math.floor(32.58884));
+console.log(Math.ceil(32.58884));
+console.log(Math.round(32.58884));
+
+// Задание 4
+const nums = [52, 53, 49, 77, 21, 32];
+console.log('min:', Math.min(...nums), 'max:', Math.max(...nums));
+
+// Задание 5
+function random1to10() {
+  return Math.floor(Math.random() * 10) + 1;
+}
+console.log(random1to10());
+
+// Задание 6
+function randomArray(n) {
+  const len = Math.floor(n / 2);
+  return Array.from({ length: len }, () => Math.floor(Math.random() * (n + 1)));
+}
+console.log(randomArray(10));
+
+// Задание 7
+function randomInRange(a, b) {
+  return Math.floor(Math.random() * (b - a + 1)) + a;
+}
+console.log(randomInRange(5, 15));
+
+// Задание 8
+console.log(new Date().toLocaleString('ru-RU'));
+
+// Задание 9
+const currentDate = new Date();
+const futureDate = new Date(currentDate);
+futureDate.setDate(currentDate.getDate() + 73);
+console.log(futureDate.toLocaleDateString('ru-RU'));
+
+// Задание 10
+function formatDate(date) {
+  const months = ['января','февраля','марта','апреля','мая','июня',
+                  'июля','августа','сентября','октября','ноября','декабря'];
+  const days = ['воскресенье','понедельник','вторник','среда','четверг',
+                'пятница','суббота'];
+  const d = new Date(date);
+  const pad = n => String(n).padStart(2, '0');
+  return `Дата: ${d.getDate()} ${months[d.getMonth()]} ${d.getFullYear()} — это ${days[d.getDay()]}.\n` +
+         `Время: ${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`;
+}
+console.log(formatDate(new Date()));
+
+
+/*
+
 const number = [1, 5, 4, 10, 0, 3];
 let i = 0;
 
