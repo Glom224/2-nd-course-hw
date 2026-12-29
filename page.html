@@ -6,7 +6,91 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Java-task</title>
 </head>
-<body>
+  <body>
+        <!-- 1 -->
+    <h1 id="title1">Заголовок задания 1</h1>
+    <button id="btn1">Скрыть</button>
+
+    <!-- 2 -->
+    <p id="para2">Абзац задания 2</p>
+    <button id="btn2">Изменить цвет</button>
+
+    <!-- 3 -->
+    <h1 id="title3">Старый текст</h1>
+    <button id="btn3">Изменить текст</button>
+
+    <!-- 4 -->
+    <p class="description">Описание A</p>
+    <p class="description">Описание B</p>
+    <button id="btn4">Изменить все description</button>
+
+    <!-- 5 -->
+    <p class="note">Просто абзац</p>
+    <p class="description">Первый description</p>
+    <p class="description">Второй description</p>
+    <button id="btn5">Новый текст для description</button>
+
+    <!-- 6 -->
+    <button id="btn6">Добавить элемент</button>
+
+    <!-- 7 -->
+    <p class="description">Удаляемый 1</p>
+    <p class="description">Удаляемый 2</p>
+    <button id="btn7">Удалить элемент</button>
+
+    <script>
+    // 1
+    const title1 = document.querySelector('#title1');
+    const btn1 = document.querySelector('#btn1');
+    btn1.addEventListener('click', () => {
+    title1.hidden = !title1.hidden;
+    btn1.textContent = title1.hidden ? 'Показать' : 'Скрыть';
+    });
+
+    // 2
+    const para2 = document.querySelector('#para2');
+    const btn2 = document.querySelector('#btn2');
+    btn2.addEventListener('click', () => {
+    para2.style.color = 'blue';
+    });
+
+    // 3
+    const title3 = document.querySelector('#title3');
+    const btn3 = document.querySelector('#btn3');
+    btn3.addEventListener('click', () => {
+    title3.textContent = 'Привет, мир!';
+    });
+
+    // 4
+    const btn4 = document.querySelector('#btn4');
+    btn4.addEventListener('click', () => {
+    const items = document.querySelectorAll('.description');
+    items.forEach(el => el.textContent = 'Измененный текст');
+    });
+
+    // 5
+    const btn5 = document.querySelector('#btn5');
+    btn5.addEventListener('click', () => {
+    document.querySelectorAll('p.description').forEach(el => {
+        el.textContent = 'Новый текст';
+    });
+    });
+
+    // 6
+    const btn6 = document.querySelector('#btn6');
+    btn6.addEventListener('click', () => {
+    const p = document.createElement('p');
+    p.textContent = 'Новый абзац';
+    document.body.appendChild(p);
+    });
+
+    // 7
+    const btn7 = document.querySelector('#btn7');
+    btn7.addEventListener('click', () => {
+    const first = document.querySelector('p.description');
+    if (first) first.remove();
+    });
+    </script>
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
