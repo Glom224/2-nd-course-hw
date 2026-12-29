@@ -1,4 +1,5 @@
 
+/*
 // Задание 1
 const people = [
    { name: 'Глеб', age: 29 },
@@ -63,8 +64,6 @@ function sayHi(name) {
    console.log(`Привет, ${name}!`);
 }
 delayForSecond2(() => sayHi('Глеб'));
-
-/*
 
 // Задание 1
 console.log('js'.toUpperCase());
